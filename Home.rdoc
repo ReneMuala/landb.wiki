@@ -1,6 +1,4 @@
-**Example of a landb file:**
-
-========================
+== example of a landb file
 
 @version : 0.1
 
