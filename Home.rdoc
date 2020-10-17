@@ -4,19 +4,20 @@
 
 @version : 0.1
 
-____EMP____ 
+__EMP__
 employee {
-____NAM____
+
+__NAM__
    name : “Renatus Cartesius”
-____AGE____
+__AGE__
    age : 16
-____SAL____
+__SAL__
    salary : 47.809
-____PHO____
+__PHO__
    phone_number : +0123456789
-____SEC____
+__SEC__
    sector : ‘A’
-\__WOR__
+__WOR__
    work_days : [
    “Monday”,
    “Friday”
