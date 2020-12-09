@@ -50,7 +50,7 @@ and link the two libraries (landb and lanconv), to create the standalone version
 
 <linker path> -r landb.o lanconv.o -o landb_sa.o
 
-If everything is ok, the code should compiled and the file "landb_sa.o" will be created.
+If everything is ok, the code should compiled and the file "landb_sa.o" will be created, linke it to your program when using the library.
 
 *** Example:
 
