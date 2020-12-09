@@ -49,3 +49,22 @@ and link the two libraries (landb and lanconv), to create the standalone version
 <linker path> -r landb.o lanconv.o -o landb_sa.o
 
 If everything is ok, the code should compiled and the file "landb_sa.o" will be created.
+
+examples:
+
+Hello world program
+#+BEGIN_QUOTE
+#include <iostream> // library for input and output
+
+#include "landb.hpp" // inclusion of our library
+
+int main (int argc, const char * argv []) {
+     
+lan :: db database; // our database
+
+database.set_string ("message", "Hello world"); // declaring our variable message of type string, containing “Hello world”
+
+std :: cout << database.get_string ("message"); //getting and printing our message
+
+}
+#+END_QUOTE
