@@ -54,7 +54,7 @@ Se tudo estiver bem, o código deve ser compilado e o arquivo "landb_sa.o" será
 *** Exemplo:
 
 Programa Hello World
-# + BEGIN_QUOTE
+#+BEGIN_QUOTE
 #include <iostream> // biblioteca para entrada e saída
 
 #include "landb.hpp" // inclusão de nossa biblioteca
@@ -68,7 +68,7 @@ database.set_string("mensagem", "Olá, mundo"); // declarando nossa mensagem var
 std::cout << database.get_string("mensagem"); // obtendo e imprimindo nossa mensagem
 
 }
-# + END_QUOTE
+#+END_QUOTE
 
 *** Aprenda mais:
 
