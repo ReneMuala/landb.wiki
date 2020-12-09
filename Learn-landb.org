@@ -38,11 +38,11 @@ Landb can be used in to:
 
 /I think that you got it/ 😁
 
-** Unsing landb
+** Using landb
 
 To start using landb, in unix-like OSes(like linux distros, MacOS and others), download it's source code and type /make/ in *terminal* while inside it's directory.
 
-In Windows, the ting is a little bit different. if you have *MinGw* download the source and compile in CMD by typing:
+In Windows, the thing is a little bit different. if you have *MinGw* download the source and compile in CMD by typing:
 
 <compiler path> -c source\lanconv\source\lanconv.cpp source\landb.cpp -std=c++17 
 
