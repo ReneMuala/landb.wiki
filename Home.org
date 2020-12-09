@@ -1,0 +1,40 @@
+- 🔰 Clique aqui para ver a versão em *Português.
+
+/⚠️ Attention: this is a translated version of the original manual, which is in Portuguese. So, if you notice any flaws, I ask you to report./
+
+* Implementing the landb library 
+
+landb is a library created for the management of data arranged in a predefined structure.
+
+The data is called *offline variable*, due to the possibility of being stored as static variable in files. 
+The landb structure supports variables and classes, it is usually saved in files in .landb or .ldb format.
+
+*** What can you do with landb?🛠
+
+Landb can be used in to:
+
+▷ create *offline variables*.
+
+• It supports all C types, including structs (classes in landb), strings and Arrays.
+
+▷ Easily save and load your program data.
+
+• The landb structure is so simple that everyone can understand😄
+
+/Take a look:/
+
+#fruit : "Banana"
+
+#pi : 3.14;
+
+#array : [1,["Two",3,'F'], 5.01]
+
+/#message : "this does not exists"/
+
+#important-class {
+    #important-number: 7;
+    #important-name: "Muala"
+}
+
+/I think that you got it/😁
+
