@@ -1,3 +1,5 @@
+- 🔰 Click here to see the English version.
+
 * Implementação da biblioteca Landb
 
 landb é uma biblioteca criada para o gerenciamento de dados organizados em uma estrutura predefinida.
