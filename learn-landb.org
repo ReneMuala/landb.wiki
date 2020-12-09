@@ -1,6 +1,6 @@
 - 🔰 Clique aqui para ver a versão em *Português.
 
-/⚠️ Attention: this is a translated version of the original manual, which is in Portuguese. So, if you notice any flaws, I ask you to report./
+/⚠️ Attention: this is a translated version of the original manual, which is in Portuguese. So, if you notice any flaws, I ask you to report, sorry for my English😅./
 
 * Implementing the landb library 
 
@@ -36,5 +36,16 @@ Landb can be used in to:
     #important-name: "Muala"
 }
 
-/I think that you got it/😁
+/I think that you got it/ 😁
 
+To start using landb, in unix-like OSes(like linux distros, MacOS and others), download it's source code and type /make/ in *terminal* while inside it's directory.
+
+In Windows, the ting is a little bit different. if you have *MinGw* download the source and compile in CMD by typing:
+
+<compiler path> -c source\lanconv\source\lanconv.cpp source\landb.cpp -std=c++17 
+
+and link the two libraries (landb and lanconv), to create the standalone version:
+
+<linker path> -r landb.o lanconv.o -o landb_sa.o
+
+If everything is ok, the code should compiled and the file "landb_sa.o" will be created.
