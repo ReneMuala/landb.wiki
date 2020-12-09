@@ -6,5 +6,5 @@
 #+END_QUOTE
 
 #+BEGIN_QUOTE
-- 🔰 Clique aqui para ter a Tour em Português.
+- 🔰 Clique [[https://github.com/ReneMuala/landb/wiki/Aprender-landb][aqui]] para ter a Tour em Português.
 #+END_QUOTE
