@@ -1,6 +1,6 @@
 - 🔰 Clique aqui para ver a versão em *Português.
 
-/⚠️ Attention: this is a translated version of the original manual, which is in Portuguese. So, if you notice any flaws, I ask you to report, sorry for my English😅./
+⚠️ /Attention: this is a translated version of the original manual, which is in Portuguese. So, if you notice any flaws, I ask you to report, sorry for my English./ 😅
 
 * Implementing the landb library 
 
@@ -38,6 +38,8 @@ Landb can be used in to:
 
 /I think that you got it/ 😁
 
+** Unsing landb
+
 To start using landb, in unix-like OSes(like linux distros, MacOS and others), download it's source code and type /make/ in *terminal* while inside it's directory.
 
 In Windows, the ting is a little bit different. if you have *MinGw* download the source and compile in CMD by typing:
@@ -50,7 +52,7 @@ and link the two libraries (landb and lanconv), to create the standalone version
 
 If everything is ok, the code should compiled and the file "landb_sa.o" will be created.
 
-examples:
+*** Example:
 
 Hello world program
 #+BEGIN_QUOTE
@@ -68,3 +70,7 @@ std :: cout << database.get_string ("message"); //getting and printing our messa
 
 }
 #+END_QUOTE
+
+*** Learn more:
+
+Download the oficial documentation here. 
