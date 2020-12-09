@@ -1,6 +1,6 @@
 - 🔰 Clique aqui para ver a versão em *Português.
 
-⚠️ /Attention: this is a translated version of the original manual, which is in Portuguese. So, if you notice any flaws, I ask you to report, sorry for my English./ 😅
+⚠️ /Attention: this is a translated version of the original manual, which is in Portuguese. So, if you notice any flaws, I ask you to report./
 
 * Implementing the landb library 
 
