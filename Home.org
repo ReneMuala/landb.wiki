@@ -1,0 +1,10 @@
+* Welcome to the landb wiki!
+* Bem vindo a wiki landb!
+
+#+BEGIN_QUOTE
+- 🔰 Click here to have the English tour.
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+- 🔰 Clique aqui para ter a Tour em Português.
+#+END_QUOTE
