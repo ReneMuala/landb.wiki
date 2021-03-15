@@ -1,0 +1,3 @@
+* Welcome to landb wiki!
+
+/Current landb version: 2.1/
