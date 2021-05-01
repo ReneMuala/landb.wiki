@@ -92,5 +92,5 @@ Don't forget to add `landb.hpp` to your source's directory.
 
 The program should output `Hello world`.
 
-Go back to [Home](google.com).
+Go back to [Home](https://github.com/ReneMuala/landb/wiki).
 
