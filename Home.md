@@ -2,7 +2,7 @@
 
 Welcome to the landb official documentation.
 
-I recommend you to read [README.md](README.md) in order to get involved.
+I recommend you to read [README.md](https://github.com/ReneMuala/landb/blob/74d2166f9abcf47b09a0daa32e39af29507306f5/README.md) in order to get involved.
 
 ## Table of contents 📚
 
